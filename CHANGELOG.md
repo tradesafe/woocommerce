@@ -1,8 +1,17 @@
-<!--- BEGIN HEADER -->
+<!-- BEGIN HEADER -->
 # Changelog
 
 All notable changes to this project will be documented in this file.
-<!--- END HEADER -->
+<!-- END HEADER -->
+
+## [3.0.2](https://github.com/tradesafe/woocommerce/compare/v3.0.1...v3.0.2) (2026-12-17)
+
+### Bug Fixes
+
+* Updated supported versions ([7dc419](https://github.com/tradesafe/woocommerce/commit/7dc419ba18df2fdced6034be7abe5cbe0c41aac2))
+
+
+---
 
 ## [3.0.1](https://github.com/tradesafe/woocommerce/compare/v3.0.0...v3.0.1) (2026-04-24)
 
