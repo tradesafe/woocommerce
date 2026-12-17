@@ -2,7 +2,7 @@
 Contributors: richardnbanks, tradesafeops
 Tags: woocommerce, dokan, payment gateway, escrow, credit card
 Requires at least: 6.0
-Tested up to: 6.9
+Tested up to: 7.2
 Requires PHP: 8.0
 Stable tag: 3.0.1
 License: GPLv3
